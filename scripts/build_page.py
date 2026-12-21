@@ -36,7 +36,7 @@ WORKS = [
         "num": "04",
         "title": "SAGA IT COMMUNITY DAY",
         "text": "県内のITコミュニティが集まるイベントです。\n参加コミュニティとして、\nまた運営メンバーの一人として関わっています。",
-        "href": "https://furukawa3152.github.io/saga-it-community-day2027/",
+        "href": "https://saga-it-community-day.github.io/",
         "label": "イベントを見る",
     },
 ]
